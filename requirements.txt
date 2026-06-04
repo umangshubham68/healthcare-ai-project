@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv
+sqlalchemy
+psycopg2-binary
+chromadb
+redis
+langgraph
+langchain
+langchain-aws
+boto3
+python-multipart
+pypdf
+Pillow
